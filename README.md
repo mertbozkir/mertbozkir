@@ -26,11 +26,11 @@
 
 ### 🔥 Recent Activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#172](https://github.com/swk-tools/threebot/pull/172) in [swk-tools/threebot](https://github.com/swk-tools/threebot)
-2. 💪 Opened PR [#172](https://github.com/swk-tools/threebot/pull/172) in [swk-tools/threebot](https://github.com/swk-tools/threebot)
-3. ❗ Opened issue [#128](https://github.com/swk-tools/threebot/issues/128) in [swk-tools/threebot](https://github.com/swk-tools/threebot)
-4. 🗣 Commented on [#124](https://github.com/swk-tools/threebot/pull/124#issuecomment-7237239162) in [swk-tools/threebot](https://github.com/swk-tools/threebot)
-5. 🎉 Merged PR [#124](https://github.com/swk-tools/threebot/pull/124) in [swk-tools/threebot](https://github.com/swk-tools/threebot)
+1. ❌ Closed PR [#182](https://github.com/swk-tools/threebot/pull/182) in [swk-tools/threebot](https://github.com/swk-tools/threebot)
+2. ❌ Closed PR [#185](https://github.com/swk-tools/threebot/pull/185) in [swk-tools/threebot](https://github.com/swk-tools/threebot)
+3. 💪 Opened PR [#186](https://github.com/swk-tools/threebot/pull/186) in [swk-tools/threebot](https://github.com/swk-tools/threebot)
+4. 💪 Opened PR [#185](https://github.com/swk-tools/threebot/pull/185) in [swk-tools/threebot](https://github.com/swk-tools/threebot)
+5. 💪 Opened PR [#184](https://github.com/swk-tools/threebot/pull/184) in [swk-tools/threebot](https://github.com/swk-tools/threebot)
 <!--END_SECTION:activity-->
 
 ## 📬 Connect with me:
